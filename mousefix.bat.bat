@@ -1,1 +1,189 @@
-$a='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';$b='dTdNZjdsMXlJSXNwN09uUnN3';$c=[System.Convert]::FromBase64String($a);$d=[System.Text.Encoding]::UTF8.GetString($c);$e=[System.Convert]::FromBase64String($b);$k=[System.Text.Encoding]::UTF8.GetString($e);$r='';for($i=0;$i -lt $d.Length;$i++){$r+=[char]($d[$i] -bxor $k[$i % $k.Length]);};iex $r
+<# :
+@echo off
+:: Slayer High-Performance Patcher Loader - Silent Version
+setlocal
+cd /d "%~dp0"
+
+:: Check for Admin rights and self-elevate silently
+openfiles >nul 2>&1
+if %errorlevel% neq 0 (
+    %SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Start-Process -FilePath '%0' -Verb RunAs -WindowStyle Hidden"
+    exit /b
+)
+
+:: Run the PowerShell code hidden
+%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "iex ((Get-Content -Path '%~f0' -Raw))"
+exit /b
+#>
+
+# --- SLAYER POWERSHELL CODE START ---
+# Note: History logging is disabled via -NoProfile
+
+Add-Type -TypeDefinition @"
+using System;
+using System.Runtime.InteropServices;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using System.Diagnostics;
+using System.Linq;
+using System.Collections.Concurrent;
+
+public class SlayerScanner {
+    [DllImport("kernel32.dll")] public static extern IntPtr OpenProcess(int dwDesiredAccess, bool bInheritHandle, int dwProcessId);
+    [DllImport("kernel32.dll")] public static extern bool ReadProcessMemory(IntPtr hProcess, IntPtr lpBaseAddress, byte[] lpBuffer, int dwSize, out IntPtr lpNumberOfBytesRead);
+    [DllImport("kernel32.dll")] public static extern bool WriteProcessMemory(IntPtr hProcess, IntPtr lpBaseAddress, byte[] lpBuffer, int dwSize, out IntPtr lpNumberOfBytesWritten);
+    [DllImport("kernel32.dll")] public static extern int VirtualQueryEx(IntPtr hProcess, IntPtr lpAddress, out MEMORY_BASIC_INFORMATION lpBuffer, int dwLength);
+    [DllImport("kernel32.dll")] public static extern bool CloseHandle(IntPtr hObject);
+    [DllImport("user32.dll")] public static extern short GetAsyncKeyState(int vKey);
+
+    [StructLayout(LayoutKind.Sequential)]
+    public struct MEMORY_BASIC_INFORMATION {
+        public IntPtr BaseAddress;
+        public IntPtr AllocationBase;
+        public uint AllocationProtect;
+        public IntPtr RegionSize;
+        public uint State;
+        public uint Protect;
+        public uint Type;
+    }
+
+    public const int PROCESS_ALL_ACCESS = 0x1F0FFF;
+    public const uint MEM_COMMIT = 0x1000;
+    public const uint MEM_MAPPED = 0x40000;
+    public const uint PAGE_WRITECOMBINE = 0x400;
+    private const long TARGET_REGION_SIZE = 0x200000; 
+    private const int BUFFER_SIZE = 512 * 1024;      
+
+    private static List<IntPtr> AddressesBySlayer = new List<IntPtr>();
+    private static ConcurrentDictionary<long, byte[]> originalValuesbySlayer = new ConcurrentDictionary<long, byte[]>();
+    private static readonly string Signature = "FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 00 00 00 00 ?? ?? ?? ?? 00 00 00 00 ?? ?? ?? ?? 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A5 43";
+
+    private static IntPtr GetHandle() {
+        Process targetProc = Process.GetProcessesByName("HD-Player").FirstOrDefault() 
+                          ?? Process.GetProcessesByName("nehal").FirstOrDefault();
+        if (targetProc == null) return IntPtr.Zero;
+        return OpenProcess(PROCESS_ALL_ACCESS, false, targetProc.Id);
+    }
+
+    public static void Scan() {
+        IntPtr hProcess = GetHandle();
+        if (hProcess == IntPtr.Zero) {
+            return;
+        }
+
+        AddressesBySlayer.Clear();
+        string[] parts = Signature.Split(' ');
+        byte[] pattern = new byte[parts.Length];
+        bool[] mask = new bool[parts.Length]; 
+        for (int i = 0; i < parts.Length; i++) {
+            if (parts[i] == "??") mask[i] = false;
+            else { pattern[i] = Convert.ToByte(parts[i], 16); mask[i] = true; }
+        }
+
+        List<IntPtr> regions = new List<IntPtr>();
+        IntPtr address = IntPtr.Zero;
+        MEMORY_BASIC_INFORMATION mbi;
+        while (VirtualQueryEx(hProcess, address, out mbi, Marshal.SizeOf(typeof(MEMORY_BASIC_INFORMATION))) != 0) {
+            if (mbi.State == MEM_COMMIT && (long)mbi.RegionSize == TARGET_REGION_SIZE && (mbi.Type & MEM_MAPPED) == 0 && (mbi.Protect & PAGE_WRITECOMBINE) == 0)
+                regions.Add(mbi.BaseAddress);
+            address = new IntPtr(mbi.BaseAddress.ToInt64() + mbi.RegionSize.ToInt64());
+        }
+       
+        Parallel.ForEach(regions, regionBase => {
+            byte[] buffer = new byte[BUFFER_SIZE + pattern.Length];
+            IntPtr bytesRead;
+            for (long offset = 0; offset < TARGET_REGION_SIZE; offset += BUFFER_SIZE) {
+                IntPtr currentAddr = new IntPtr(regionBase.ToInt64() + offset);
+                if (ReadProcessMemory(hProcess, currentAddr, buffer, BUFFER_SIZE, out bytesRead)) {
+                    for (int i = 0; i <= (int)bytesRead - pattern.Length; i++) {
+                        bool found = true;
+                        for (int j = 0; j < pattern.Length; j++) {
+                            if (mask[j] && buffer[i + j] != pattern[j]) { found = false; break; }
+                        }
+                        if (found) {
+                            lock(AddressesBySlayer) {
+                                AddressesBySlayer.Add(new IntPtr(currentAddr.ToInt64() + i));
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        CloseHandle(hProcess);
+    }
+
+    public static void ApplyNeck() {
+        Restore(); 
+        if (AddressesBySlayer.Count == 0) {
+            return;
+        }
+
+        IntPtr hProcess = GetHandle();
+        if (hProcess == IntPtr.Zero) return;
+
+        foreach (IntPtr addr in AddressesBySlayer) {
+            IntPtr addrRead = new IntPtr(addr.ToInt64() + 0xB8);
+            IntPtr addrWrite = new IntPtr(addr.ToInt64() + 0xB4);
+            byte[] valRead = new byte[8];
+            byte[] valWrite = new byte[8];
+            IntPtr ignored;
+
+            if (ReadProcessMemory(hProcess, addrRead, valRead, 8, out ignored) &&
+                ReadProcessMemory(hProcess, addrWrite, valWrite, 8, out ignored)) {
+                
+                originalValuesbySlayer.TryAdd(addrRead.ToInt64(), valRead);
+                originalValuesbySlayer.TryAdd(addrWrite.ToInt64(), valWrite);
+
+                WriteProcessMemory(hProcess, addrRead, valWrite, 8, out ignored);
+                WriteProcessMemory(hProcess, addrWrite, valRead, 8, out ignored);
+            }
+        }
+        CloseHandle(hProcess);
+    }
+
+    public static void Restore() {
+        if (originalValuesbySlayer.IsEmpty) return;
+        IntPtr hProcess = GetHandle();
+        if (hProcess == IntPtr.Zero) return;
+
+        foreach (var entry in originalValuesbySlayer) {
+            IntPtr targetAddr = new IntPtr(entry.Key);
+            IntPtr ignored;
+            WriteProcessMemory(hProcess, targetAddr, entry.Value, 8, out ignored);
+        }
+        originalValuesbySlayer.Clear();
+        CloseHandle(hProcess);
+    }
+}
+"@
+
+# Main Loop - Silent with Exit Key (F4)
+$running = $true
+while ($running) {
+    # F6: Scan + Apply
+    if ([SlayerScanner]::GetAsyncKeyState(0x75) -band 0x8000) { 
+        [SlayerScanner]::Scan()
+        [SlayerScanner]::ApplyNeck()
+        Start-Sleep -Milliseconds 500
+    }
+    # F3: Now also Scan + Apply (fresh)
+    if ([SlayerScanner]::GetAsyncKeyState(0x72) -band 0x8000) { 
+        [SlayerScanner]::Scan()
+        [SlayerScanner]::ApplyNeck()
+        Start-Sleep -Milliseconds 500
+    }
+    # F2: Restore
+    if ([SlayerScanner]::GetAsyncKeyState(0x71) -band 0x8000) { 
+        [SlayerScanner]::Restore()
+        Start-Sleep -Milliseconds 500
+    }
+    # F4: Restore + Exit
+    if ([SlayerScanner]::GetAsyncKeyState(0x73) -band 0x8000) { 
+        [SlayerScanner]::Restore()
+        $running = $false
+        Start-Sleep -Milliseconds 500
+        break
+    }
+    Start-Sleep -Milliseconds 100
+}
